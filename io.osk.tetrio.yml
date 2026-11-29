@@ -1,8 +1,8 @@
 app-id: io.osk.tetrio
 runtime: org.freedesktop.Platform
-runtime-version: '25.08'
+runtime-version: '26.08'
 base: org.electronjs.Electron2.BaseApp
-base-version: '25.08'
+base-version: '26.08'
 sdk: org.freedesktop.Sdk
 command: tetrio-run
 finish-args:
@@ -17,8 +17,8 @@ modules:
     buildsystem: simple
     sources:
       - type: archive
-        url: https://tetr.io/about/desktop/builds/10/TETR.IO%20Setup.tar.gz
-        sha256: 474138f6114a65313f3f5ffd938d98b38eb6e817d8fc396978a0c58a475730e5
+        url: https://tetr.io/about/desktop/builds/11/TETR.IO%20Setup.tar.gz
+        sha256: eb0443a1b85994bf81c68e25390b174b2faae7c057ecc2fcc515fa2f71d66805
         dest: ./tetr-tarball
       - type: file
         path: ./tetrio-run

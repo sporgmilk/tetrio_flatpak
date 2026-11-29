@@ -1,5 +1,5 @@
 # tetrio_flatpak
-A flatpak build of tetr.io (v10)
+A flatpak build of tetr.io (v11)
 
 # Build instructions:
 
@@ -9,7 +9,7 @@ A flatpak build of tetr.io (v10)
 
 ### Install dependencies
 
-    flatpak install org.electronjs.Electron2.BaseApp/x86_64/25.08 org.freedesktop.Sdk/x86_64/25.08
+    flatpak install org.electronjs.Electron2.BaseApp/x86_64/26.08 org.freedesktop.Sdk/x86_64/26.08
 
 ### Build/install
 
